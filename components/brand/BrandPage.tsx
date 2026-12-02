@@ -1,6 +1,7 @@
 import BrandHero from "./BrandHero";
 import BrandServices from "./BrandServices";
 import BrandModels from "./BrandModels";
+import BrandFAQ from "./BrandFAQ";
 import TestimonialsSection from "@/components/testimonials/TestimonialsSection";
 import FinalCTA from "@/components/cta/FinalCTA";
 import BrandPageView from "@/components/analytics/BrandPageView";
@@ -37,6 +38,7 @@ export default function BrandPage({ brand }: { brand: Brand }) {
       <BrandHero brand={brand} />
       <BrandServices brand={brand} />
       <BrandModels brand={brand} />
+      <BrandFAQ brand={brand} />
       {hasBrandTestimonials && (
         <TestimonialsSection
           brand={brand.brandKey}

@@ -25,5 +25,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/explainers/adas`, priority: 0.6 },
     { url: `${SITE_URL}/explainers/paint-match`, priority: 0.6 },
     { url: `${SITE_URL}/explainers/oem-parts`, priority: 0.6 },
+    { url: `${SITE_URL}/explainers/after-a-car-accident-florida`, priority: 0.6 },
   ];
 }

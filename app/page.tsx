@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { SITE_URL } from "@/lib/site";
 import HeroVideo from "@/components/hero/HeroVideo";
 import TrustStrip from "@/components/home/TrustStrip";
 import MeetSerge from "@/components/home/MeetSerge";
@@ -46,9 +46,9 @@ import FinalCTA from "@/components/cta/FinalCTA";
 // slash matches the sitemap.xml <loc> form so crawlers don't see two
 // distinct canonical signatures.
 export const metadata: Metadata = {
-  title: { absolute: `Exotic Car Collision Repair in Sarasota, FL — ${SITE_NAME}` },
+  title: { absolute: "Exotic Car Collision Repair in Sarasota, FL | SP Automotive" },
   description:
-    "Exotic car collision repair in Sarasota, FL. Factory-correct body and paint work for Lamborghini, Ferrari, McLaren, Porsche, and Audi R8. Call or text photos.",
+    "Exotic car collision repair in Sarasota, FL. Body and paint work for Lamborghini, Ferrari, McLaren, Porsche, and Audi R8. Call or text photos.",
   alternates: { canonical: `${SITE_URL}/` },
 };
 

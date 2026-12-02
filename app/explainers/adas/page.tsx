@@ -11,7 +11,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: DESCRIPTION,
+  description: "After a crash, the cameras and radar on a modern exotic must be recalibrated. Here is what ADAS recalibration involves and why most shops outsource it.",
   alternates: { canonical: `${SITE_URL}/explainers/adas` },
 };
 

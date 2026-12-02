@@ -18,7 +18,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "All Builds",
   description:
-    "Every body-kit transformation completed at SP Automotive — Lamborghini, McLaren, Porsche, Audi R8, and more. Custom widebody installs, factory paint matching, no compromises.",
+    "Widebody and body kit builds for Lamborghini, McLaren, Porsche, Audi R8, and more. Install, fitment, and factory paint match in Sarasota, FL.",
   alternates: { canonical: `${SITE_URL}/builds` },
   openGraph: {
     title: `All Builds — ${SITE_NAME}`,

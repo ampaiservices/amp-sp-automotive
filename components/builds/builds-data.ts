@@ -61,7 +61,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/urus-1016/stock.webp",
     kitImage: "/builds/urus-1016/kit.webp",
-    metaTitle: "1016 Industries Urus Widebody — SP Automotive",
+    metaTitle: "1016 Industries Urus Widebody",
     metaDescription:
       "Lamborghini Urus widebody build by SP Automotive in Sarasota, FL. 1016 Industries forged-carbon kit, factory paint match, full install.",
     accentColor: ["#000000", "#FFFFFF"],
@@ -84,7 +84,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/urus-mansory/stock.webp",
     kitImage: "/builds/urus-mansory/kit.webp",
-    metaTitle: "Mansory Venatus Urus — SP Automotive",
+    metaTitle: "Mansory Venatus Urus",
     metaDescription:
       "Mansory Venatus full body conversion for the Lamborghini Urus. Carbon panels, paint match, interior coordination. SP Automotive Sarasota.",
     accentColor: ["#000000", "#FFFFFF"],
@@ -107,7 +107,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/huracan-mansory/stock.webp",
     kitImage: "/builds/huracan-mansory/kit.webp",
-    metaTitle: "Mansory Huracán Widebody — SP Automotive",
+    metaTitle: "Mansory Huracán Widebody",
     metaDescription:
       "Mansory full body conversion for the Lamborghini Huracán. Forged carbon panels, paint match, install. SP Automotive in Sarasota, FL.",
     accentColor: ["#00B86B", "#FFFFFF"],
@@ -130,7 +130,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/huracan-sto/stock.webp",
     kitImage: "/builds/huracan-sto/kit.webp",
-    metaTitle: "Lamborghini Huracán STO Conversion — SP Automotive",
+    metaTitle: "Lamborghini Huracán STO Conversion",
     metaDescription:
       "Full Huracán EVO to STO body conversion. Cofango, wing, NACA scoop, paint match. SP Automotive Sarasota, FL.",
     accentColor: ["#FF6B00", "#FFFFFF"],
@@ -153,7 +153,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/g-wagon-brabus/stock.webp",
     kitImage: "/builds/g-wagon-brabus/kit.webp",
-    metaTitle: "Brabus G63 Widebody Build — SP Automotive",
+    metaTitle: "Brabus G63 Widebody Build",
     metaDescription:
       "Mercedes G63 Brabus widebody build by SP Automotive. Flares, hood scoops, exhaust, Monoblock wheels. Sarasota, FL.",
     accentColor: ["#000000", "#FFFFFF"],
@@ -176,7 +176,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/g-wagon-mansory/stock.webp",
     kitImage: "/builds/g-wagon-mansory/kit.webp",
-    metaTitle: "Mansory Gronos G-Wagon Build — SP Automotive",
+    metaTitle: "Mansory Gronos G-Wagon Build",
     metaDescription:
       "Mansory Gronos full carbon widebody for the Mercedes G63. Hand-laid panels, paint, install. SP Automotive Sarasota, FL.",
     accentColor: ["#000000", "#FFFFFF"],
@@ -199,7 +199,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/911-gt3rs-gmg/stock.webp",
     kitImage: "/builds/911-gt3rs-gmg/kit.webp",
-    metaTitle: "Porsche 911 GT3 RS GMG Build — SP Automotive",
+    metaTitle: "Porsche 911 GT3 RS GMG Build",
     metaDescription:
       "Porsche 911 GT3 RS with GMG Racing aero package. Carbon splitter, dive planes, swan-neck wing. SP Automotive Sarasota, FL.",
     accentColor: ["#7F8284", "#FFFFFF"],
@@ -222,7 +222,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/488-novitec/stock.webp",
     kitImage: "/builds/488-novitec/kit.webp",
-    metaTitle: "Ferrari 488 Novitec N-Largo Build — SP Automotive",
+    metaTitle: "Ferrari 488 Novitec N-Largo Build",
     metaDescription:
       "Ferrari 488 Novitec N-Largo widebody conversion. Carbon panels, paint match, optional tune. SP Automotive Sarasota, FL.",
     accentColor: ["#D40000", "#FFFFFF"],
@@ -245,7 +245,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/720s-1016/stock.webp",
     kitImage: "/builds/720s-1016/kit.webp",
-    metaTitle: "McLaren 720S 1016 Industries Widebody — SP Automotive",
+    metaTitle: "McLaren 720S 1016 Industries Widebody",
     metaDescription:
       "McLaren 720S with 1016 Industries forged-carbon widebody kit. Full install, paint match. SP Automotive Sarasota, FL.",
     accentColor: ["#FF8700", "#FFFFFF"],
@@ -268,7 +268,7 @@ export const BUILDS: Build[] = [
     ],
     stockImage: "/builds/r8-libertywalk/stock.webp",
     kitImage: "/builds/r8-libertywalk/kit.webp",
-    metaTitle: "Audi R8 Liberty Walk Widebody — SP Automotive",
+    metaTitle: "Audi R8 Liberty Walk Widebody",
     metaDescription:
       "Audi R8 V10 with Liberty Walk LB-Silhouette widebody. Bolt-on overfenders, paint, install. SP Automotive Sarasota, FL.",
     accentColor: ["#7A8085", "#FFFFFF"],

@@ -11,7 +11,7 @@ import { SITE_URL, SITE_NAME, BUSINESS_ID, CITY } from "@/lib/site";
 
 const TITLE = "Exotic Car Paint Work in Sarasota, FL";
 const DESCRIPTION =
-  "Exotic car paint work in Sarasota, FL. Factory color match, tri-coats, full repaints, color changes, and carbon clear refresh. Booth-mixed, every coat measured.";
+  "Exotic car paint work in Sarasota, FL. Factory color match, tri-coats, full repaints, color changes, and carbon clear refresh. Every coat measured.";
 
 export const metadata: Metadata = {
   title: TITLE,
