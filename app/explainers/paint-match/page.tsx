@@ -11,7 +11,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = {
   title: TITLE,
-  description: DESCRIPTION,
+  description: "Exotic paint match means matching flake, depth, gloss, and how a tri-coat catches light, not just color. Here is how it is done correctly.",
   alternates: { canonical: `${SITE_URL}/explainers/paint-match` },
 };
 

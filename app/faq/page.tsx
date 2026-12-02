@@ -8,9 +8,9 @@ import { PUBLISHED_FAQS } from "@/lib/faq-data";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Questions owners ask",
+  title: "Exotic Car Collision Repair FAQ",
   description:
-    "Timeline, OEM parts, paint match, ADAS, warranty, insurance, rental, storage, total loss, delivery — straight answers from the shop floor in Sarasota.",
+    "Timeline, OEM parts, paint match, ADAS, warranty, insurance, rental, storage, total loss, and delivery. Straight answers from the shop in Sarasota.",
   alternates: { canonical: `${SITE_URL}/faq` },
 };
 

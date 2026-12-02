@@ -5,6 +5,7 @@ import Footer from "@/components/footer/Footer";
 import Analytics from "@/components/analytics/Analytics";
 import AttributionCapture from "@/components/analytics/AttributionCapture";
 import LocalBusinessJsonLd from "@/components/seo/LocalBusinessJsonLd";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import SmoothScroll from "@/components/effects/SmoothScroll";
 import StickyContactBar from "@/components/cta/StickyContactBar";
 import { SITE_NAME, SITE_URL, TAGLINE } from "@/lib/site";
@@ -33,8 +34,8 @@ const hanken = Hanken_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: `${SITE_NAME} — ${TAGLINE}`, template: `%s — ${SITE_NAME}` },
-  description: `${TAGLINE} Factory-correct collision repair for Lamborghini, McLaren, and Audi R8. Sarasota, FL.`,
+  title: { default: `${SITE_NAME} — ${TAGLINE}`, template: `%s | SP Automotive` },
+  description: `${TAGLINE} Collision repair for Lamborghini, McLaren, Audi R8, Ferrari, and Porsche. Sarasota, FL.`,
   // No title/description/url here on purpose: Next fills og: and twitter:
   // title + description from each page's own metadata when these omit them.
   // Hard-coding them made every page share the homepage's social card text.
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${anton.variable} ${hanken.variable}`}>
       <head>
         <LocalBusinessJsonLd />
+        <BreadcrumbJsonLd />
         {/* Preload the poster only — it's the LCP candidate. The video element streams on its own; explicit video preload was tanking LCP at 9.8MB. */}
         <link rel="preload" as="image" href="/hero-clips/cinematic-poster.jpg" fetchPriority="high" />
       </head>

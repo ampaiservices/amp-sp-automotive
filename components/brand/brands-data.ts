@@ -32,9 +32,9 @@ export const BRANDS: Brand[] = [
     slug: "lamborghini-collision-repair-sarasota",
     name: "Lamborghini",
     brandKey: "lamborghini",
-    metaTitle: "Lamborghini Collision Repair — Sarasota, FL",
+    metaTitle: "Lamborghini Collision Repair, Sarasota, FL",
     metaDescription:
-      "Factory-correct collision repair for Aventador, Huracán, Urus, Revuelto, and SVJ. Tri-coat paint match, carbon-fiber repair, ADAS recalibration. Sarasota, FL.",
+      "Collision repair for Aventador, Huracán, Urus, Revuelto, and SVJ. Tri-coat paint match, carbon-fiber repair, ADAS recalibration. Sarasota, FL.",
     eyebrow: "Sarasota, FL · OEM-procedure body work",
     headline: "Lamborghini collision repair, factory-correct.",
     intro:
@@ -82,7 +82,7 @@ export const BRANDS: Brand[] = [
     slug: "mclaren-collision-repair-sarasota",
     name: "McLaren",
     brandKey: "mclaren",
-    metaTitle: "McLaren Collision Repair — Sarasota, FL",
+    metaTitle: "McLaren Collision Repair, Sarasota, FL",
     metaDescription:
       "MonoCage carbon-tub-correct repair for 720S, 765LT, Artura, GT, and 750S. Hydraulic suspension, dihedral door alignment, factory paint. Sarasota, FL.",
     eyebrow: "Sarasota, FL · OEM-procedure body work",
@@ -134,7 +134,7 @@ export const BRANDS: Brand[] = [
     slug: "audi-r8-collision-repair-sarasota",
     name: "Audi R8",
     brandKey: "audi",
-    metaTitle: "Audi R8 Collision Repair — Sarasota, FL",
+    metaTitle: "Audi R8 Collision Repair, Sarasota, FL",
     metaDescription:
       "Aluminum spaceframe-correct repair for R8 V10, V10 Plus, GT, and Performance. Quattro alignment, magnetic ride suspension, factory paint. Sarasota, FL.",
     eyebrow: "Sarasota, FL · OEM-procedure body work",
@@ -180,9 +180,9 @@ export const BRANDS: Brand[] = [
     slug: "ferrari-collision-repair-sarasota",
     name: "Ferrari",
     brandKey: "ferrari",
-    metaTitle: "Ferrari Collision Repair — Sarasota, FL",
+    metaTitle: "Ferrari Collision Repair, Sarasota, FL",
     metaDescription:
-      "Factory-correct collision repair for 488, F8, 296, SF90, Roma, 812, Portofino, and Purosangue. Aluminum-chassis welding, tri-coat Rosso match, hybrid HV systems. Sarasota, FL.",
+      "Collision repair for 488, F8, 296, SF90, Roma, 812, Portofino, and Purosangue. Aluminum chassis welding, Rosso paint match, hybrid HV. Sarasota, FL.",
     eyebrow: "Sarasota, FL · OEM-procedure body work",
     headline: "Ferrari collision repair, factory-correct.",
     intro:
@@ -236,9 +236,9 @@ export const BRANDS: Brand[] = [
     slug: "porsche-collision-repair-sarasota",
     name: "Porsche",
     brandKey: "porsche",
-    metaTitle: "Porsche Collision Repair — Sarasota, FL",
+    metaTitle: "Porsche Collision Repair, Sarasota, FL",
     metaDescription:
-      "Factory-correct collision repair for 911, GT3, GT3 RS, Taycan, Cayenne, Panamera, and 718. PASM dampers, carbon-ceramic, EV high-voltage, factory paint. Sarasota, FL.",
+      "Collision repair for 911, GT3, GT3 RS, Taycan, Cayenne, Panamera, and 718. PASM dampers, carbon-ceramic brakes, factory paint. Sarasota, FL.",
     eyebrow: "Sarasota, FL · OEM-procedure body work",
     headline: "Porsche collision repair, factory-correct.",
     intro:

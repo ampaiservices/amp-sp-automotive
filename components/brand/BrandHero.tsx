@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PhoneCTA from "@/components/ui/PhoneCTA";
 import SmsCTA from "@/components/ui/SmsCTA";
+import { SITE_NAME, CITY, REGION, PHONE } from "@/lib/site";
 import type { Brand } from "./brands-data";
 
 export default function BrandHero({ brand }: { brand: Brand }) {
@@ -10,6 +11,14 @@ export default function BrandHero({ brand }: { brand: Brand }) {
         <p className="eyebrow">{brand.eyebrow}</p>
         <h1 className="mt-5 display-lg">{brand.headline}</h1>
         <p className="mt-8 max-w-3xl lead">{brand.intro}</p>
+        <div className="mt-8 max-w-3xl rounded-2xl border border-hairline p-6 md:p-8">
+          <p className="eyebrow">Short answer</p>
+          <p className="editorial mt-3 text-bone/85">
+            {SITE_NAME} fixes {brand.name} collision damage in {CITY}, {REGION}. We work on the{" "}
+            {brand.models.slice(0, 4).join(", ")}, and more, including body, paint, frame, and ADAS
+            recalibration with OEM parts. Call or text photos of the damage to {PHONE} to start.
+          </p>
+        </div>
         <div className="mt-10 flex flex-wrap items-center gap-4">
           <PhoneCTA size="lg" location="brand-hero" />
           <SmsCTA location="brand-hero" />

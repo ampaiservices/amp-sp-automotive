@@ -12,7 +12,7 @@ import { SITE_URL, SITE_NAME, BUSINESS_ID, CITY } from "@/lib/site";
 
 const TITLE = "Body Kit Installation in Sarasota, FL";
 const DESCRIPTION =
-  "Body kit installation in Sarasota, FL. Widebody and aero kits mounted, paint-matched, and finished to spec, with fitment and clearance checked before delivery.";
+  "Body kit installation in Sarasota, FL. Widebody and aero kits mounted, paint-matched, and finished, with fitment and clearance checked before delivery.";
 
 export const metadata: Metadata = {
   title: TITLE,

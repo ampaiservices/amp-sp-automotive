@@ -29,6 +29,7 @@ export default function LocalBusinessJsonLd() {
     },
     areaServed: { "@type": "City", name: CITY },
     image: `${SITE_URL}/logos/sp-mark.png`,
+    logo: `${SITE_URL}/logos/sp-mark.png`,
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",

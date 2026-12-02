@@ -14,7 +14,7 @@ import {
 } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact — Sarasota, FL",
+  title: "Contact the Shop in Sarasota, FL",
   description:
     "Talk to Serge directly about collision repair in Sarasota, FL. Call, text, or send photos of the damage and Serge calls you back.",
   alternates: { canonical: `${SITE_URL}/contact` },

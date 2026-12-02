@@ -69,6 +69,7 @@ export default function Footer() {
           <Link href="/explainers/adas" className="link-underline flex md:block items-center min-h-[44px] md:min-h-0 hover:text-bone transition-colors">ADAS recalibration</Link>
           <Link href="/explainers/paint-match" className="link-underline flex md:block items-center min-h-[44px] md:min-h-0 hover:text-bone transition-colors">Paint match</Link>
           <Link href="/explainers/oem-parts" className="link-underline flex md:block items-center min-h-[44px] md:min-h-0 hover:text-bone transition-colors">OEM parts</Link>
+          <Link href="/explainers/after-a-car-accident-florida" className="link-underline flex md:block items-center min-h-[44px] md:min-h-0 hover:text-bone transition-colors">After an accident</Link>
         </nav>
       </Surface>
     </footer>

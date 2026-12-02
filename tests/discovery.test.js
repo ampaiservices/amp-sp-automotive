@@ -39,3 +39,37 @@ test("sitemap retains unique canonical routes without fabricated modification da
     entries.every((entry) => entry.url.startsWith(`${SITE_URL}/`) && !entry.lastModified),
   ).toBe(true);
 });
+
+test("robots names search and AI crawlers and points at the sitemap", async () => {
+  const { default: robots } = await import("../app/robots");
+  const r = robots();
+  const agents = r.rules.flatMap((rule) => [rule.userAgent].flat());
+  for (const bot of ["*", "Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Applebot-Extended"])
+    expect(agents).toContain(bot);
+  expect(r.rules.every((rule) => rule.allow === "/" && !rule.disallow)).toBe(true);
+  expect(r.sitemap).toBe(`${SITE_URL}/sitemap.xml`);
+});
+
+test("every sitemap page except home has a breadcrumb, and llms lists the accident guide", async () => {
+  const { breadcrumbData } = await import("../components/seo/BreadcrumbJsonLd");
+  for (const { url } of sitemap()) {
+    const path = url.slice(SITE_URL.length);
+    if (path === "/") continue;
+    const crumbs = breadcrumbData(path);
+    expect(crumbs?.itemListElement.at(-1).item).toBe(url);
+    expect(crumbs.itemListElement[0].item).toBe(`${SITE_URL}/`);
+  }
+  expect(breadcrumbData("/builds/urus-1016").itemListElement[1].name).toBe("Builds");
+  expect(breadcrumbData("/type-ramp")).toBeNull();
+  expect(await GET().text()).toContain(`(${SITE_URL}/explainers/after-a-car-accident-florida)`);
+});
+
+test("brand page titles fit the title template and brand FAQs are plain text", async () => {
+  const { BRANDS } = await import("../components/brand/brands-data");
+  const { brandFaqs } = await import("../components/brand/BrandFAQ");
+  for (const b of BRANDS) {
+    expect(`${b.metaTitle} | SP Automotive`.length).toBeLessThan(60);
+    expect(b.metaDescription.length).toBeLessThan(155);
+    for (const f of brandFaqs(b)) expect(f.q + f.a).not.toMatch(/[–—<>]/);
+  }
+});
