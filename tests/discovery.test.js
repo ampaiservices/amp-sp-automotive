@@ -4,6 +4,7 @@ import LocalBusinessJsonLd from "../components/seo/LocalBusinessJsonLd";
 import { GET } from "../app/llms.txt/route";
 import sitemap from "../app/sitemap";
 import { SITE_URL, SITE_NAME, BUSINESS_ID } from "../lib/site";
+import { BREADCRUMB_LABELS } from "../lib/breadcrumb-labels";
 
 test("business schema keeps one stable identity without invented coordinates/address", () => {
   const html = renderToStaticMarkup(LocalBusinessJsonLd());
@@ -55,12 +56,12 @@ test("every sitemap page except home has a breadcrumb, and llms lists the accide
   for (const { url } of sitemap()) {
     const path = url.slice(SITE_URL.length);
     if (path === "/") continue;
-    const crumbs = breadcrumbData(path);
+    const crumbs = breadcrumbData(path, BREADCRUMB_LABELS);
     expect(crumbs?.itemListElement.at(-1).item).toBe(url);
     expect(crumbs.itemListElement[0].item).toBe(`${SITE_URL}/`);
   }
-  expect(breadcrumbData("/builds/urus-1016").itemListElement[1].name).toBe("Builds");
-  expect(breadcrumbData("/type-ramp")).toBeNull();
+  expect(breadcrumbData("/builds/urus-1016", BREADCRUMB_LABELS).itemListElement[1].name).toBe("Builds");
+  expect(breadcrumbData("/type-ramp", BREADCRUMB_LABELS)).toBeNull();
   expect(await GET().text()).toContain(`(${SITE_URL}/explainers/after-a-car-accident-florida)`);
 });
 
