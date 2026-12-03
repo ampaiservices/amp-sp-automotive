@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/site";
+import { HOME_FAQS } from "@/lib/faq-data";
 import HeroVideo from "@/components/hero/HeroVideo";
 import TrustStrip from "@/components/home/TrustStrip";
 import MeetSerge from "@/components/home/MeetSerge";
@@ -52,9 +53,23 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/` },
 };
 
+const faqData = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: HOME_FAQS.map(({ q, a }) => ({
+    "@type": "Question",
+    name: q,
+    acceptedAnswer: { "@type": "Answer", text: a },
+  })),
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData).replace(/</g, "\\u003c") }}
+      />
       <HeroVideo />
       <TrustStrip />
       <MeetSerge />
@@ -64,7 +79,7 @@ export default function Home() {
       <StorageBlock />
       <BodyworkAndEstimates />
       <AboutStrip />
-      <HomeFAQ />
+      <HomeFAQ questions={HOME_FAQS} />
       <FinalCTA homepage />
     </>
   );

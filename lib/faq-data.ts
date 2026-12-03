@@ -24,12 +24,41 @@ export type FAQ = {
   published: boolean;
 };
 
+const REPAIR_TIMELINE = "Most exotic collision repairs take three to eight weeks once the parts are in hand.";
+
+export const HOME_FAQS = [
+  {
+    q: "Do you work with my insurance carrier?",
+    a: "Yes — we work with every major carrier and most regional ones. We document, supplement, and negotiate the file end-to-end. You don't talk to the adjuster; we do.",
+  },
+  {
+    q: "How long does the whole process take?",
+    a: `It usually takes one to two days to get a written estimate after your first call. ${REPAIR_TIMELINE} We give you a written timeline after we take the damaged parts off and see the full damage.`,
+  },
+  {
+    q: "What if my car is already at another shop or a tow yard?",
+    a: "We coordinate the transport ourselves at no extra cost on accepted jobs. If it's still in a yard, we'll pull the vehicle and bring it straight into indoor storage.",
+  },
+  {
+    q: "Do you work outside the Sarasota area?",
+    a: "Sarasota and within an hour's drive. The mobile estimate model means we come to you — but only inside that radius. Outside it, we can take a look from photos and coordinate transport into the shop.",
+  },
+  {
+    q: "Can you help if my insurer is considering a total loss?",
+    a: "We can send the adjuster photos and a detailed repair estimate so they can review the damage. The insurer decides whether to make a total-loss offer. If you get an offer, ask the insurer how it figured your car's value.",
+  },
+  {
+    q: "Will the repair look factory-original?",
+    a: "Yes. Every panel, paint pass, and reassembly is on Serge personally — no subcontractors. We refinish to OEM specifications and color-match in a controlled booth.",
+  },
+] satisfies ReadonlyArray<{ q: string; a: string }>;
+
 export const FAQS: FAQ[] = [
   {
     id: "timeline",
     question: "How long will my repair take?",
     answer:
-      "Most exotic collision jobs run three to eight weeks once parts are in hand. The variable is parts — OEM body panels for Lamborghini, McLaren, and Audi R8 routinely ship from Europe and can sit on a manifest for weeks. We start the forensic intake the day you bring the car in, then give you a written timeline once disassembly is complete and the real damage is documented. We do not pad estimates. We do not promise dates we cannot hold.",
+      `${REPAIR_TIMELINE} Factory body panels can take weeks to arrive. We check the car when you bring it in. After we take the damaged parts off and see the full damage, we give you a written timeline.`,
     category: "repair",
     published: true,
   },
@@ -101,7 +130,7 @@ export const FAQS: FAQ[] = [
     id: "total-loss",
     question: "What if my car is declared a total loss?",
     answer:
-      "If the carrier decides the repair cost exceeds the threshold for total loss, you have options. You can take the settlement, you can negotiate the value, or — on rare occasion with the right car — you can buy the car back as a salvage title and have us repair it anyway. We do not push you toward any of those choices. We give you the data so you can decide with your wallet open.",
+      "Ask your insurer for a written breakdown of the offer. Check the cars it used to set your car's value. If it missed options or compared your car to a different model, send the insurer that information. We can share our photos and repair estimate so the adjuster can see the full damage.",
     category: "money",
     published: true,
   },

@@ -152,7 +152,7 @@ export const BRANDS: Brand[] = [
     specialties: [
       {
         title: "Aluminum spaceframe repair",
-        copy: "The R8 uses an aluminum and CFRP space frame — joining methods are spot-welded, riveted, and bonded. We follow the Audi Spaceframe-Repair certification process and have the equipment to do it right.",
+        copy: "The R8 space frame uses aluminum and carbon fiber. We follow Audi's repair procedures to check where to spot-weld, rivet, or bond parts.",
       },
       {
         title: "V10 mid-engine integrity",
@@ -208,7 +208,7 @@ export const BRANDS: Brand[] = [
     specialties: [
       {
         title: "Aluminum chassis welding",
-        copy: "Ferrari's aluminum spaceframe (488, F8, 296, SF90) is TIG-welded by procedure with controlled heat input. We follow the Ferrari aluminum-repair certification process and document every weld for the records package.",
+        copy: "We follow Ferrari's procedures for TIG welding the aluminum space frame on the 488, F8, 296, and SF90. We control the heat and document each weld in the repair record.",
       },
       {
         title: "Rosso paint match — Corsa, Mugello, Maranello",
